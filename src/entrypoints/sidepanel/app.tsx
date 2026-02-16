@@ -1,10 +1,15 @@
-import './global.css'
+import AddContent from "@/components/AddContent";
+import ContentCard from "@/components/ContentCard";
+import Head from "@/components/Head";
 
 export default function App() {
     return (
-        <div style={{ padding: 20 }}>
-            <h1 className="text-purple-500 text-2xl">PromptOS</h1>
-            <p>Side panel working 🚀</p>
+        <div className="flex flex-col min-h-screen gap-4">
+            <Head />
+            <div className="flex-1 p-4">
+                <ContentCard />
+            </div>
+            <AddContent />
         </div>
     )
 }
